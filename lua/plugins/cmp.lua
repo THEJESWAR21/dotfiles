@@ -13,7 +13,6 @@ return {
 
 
   config = function()
-
       if vim.lsp.config then
           vim.lsp.config("*", {
               capabilities = require("cmp_nvim_lsp").default_capabilities(),
@@ -41,7 +40,7 @@ return {
         ["<C-b>"] = cmp.mapping.scroll_docs(-4),
         ["<tab>"] = cmp.mapping.confirm({ select = true }), -- Accept current selection
         ["<C-Space>"] = cmp.mapping.complete(),
-    
+
         
       }),
 
